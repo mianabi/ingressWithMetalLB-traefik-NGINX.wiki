@@ -1,4 +1,5 @@
 **Step 1 – Install Traefik Ingress Controller**
+
 In this guide, we will install the Traefik Ingress Controller using Helm. Begin by installing Helm as below:
 $ curl -fsSL -o get_helm.sh https://raw.githubusercontent.com/helm/helm/master/scripts/get-helm-3
 $ chmod 700 get_helm.sh
@@ -24,6 +25,7 @@ Verify the installation by checking all resources in the namespace:
 $ kubectl get all -n traefik
 
 **Step 2 – Expose Traefik Dashboard**
+
 Check Traefik service to check its Load balancer IP address:
 $ kubectl get svc -l app.kubernetes.io/name=traefik -n traefik
 NAME      TYPE           CLUSTER-IP      EXTERNAL-IP    PORT(S)                      AGE
