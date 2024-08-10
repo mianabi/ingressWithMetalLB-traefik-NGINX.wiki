@@ -56,3 +56,23 @@ dev.sana.com 192.168.1.34
 
 Now that your cluster has an IP address/domain name, you can easily access the Traefik Dashboard and web services. But currently, the service is not available since we do not have any Ingress created.
 Now proceed and access the Traefik Dashboard using the http://lb_ip:9000/dashboard/
+
+### After installing Traefik Ingress Controller on a Kubernetes cluster, the following set of objects are usually created:
+### Namespace: 
+A new namespace, usually called traefik, is created to separate resources related to Traefik Ingress Controller.
+### Service Account:
+A service account is created for Traefik.
+### Role and RoleBinding: 
+A Role is created to determine the necessary access for Traefik Ingress Controller. A RoleBinding is created to bind the Role to the Service Account.
+### ClusterRole and ClusterRoleBinding: 
+A ClusterRole is created to define cluster-level permissions for Traefik. A ClusterRoleBinding is created to bind the ClusterRole to the Service Account.
+### ConfigMap: 
+A ConfigMap is created to configure Traefik.
+### Deployment: 
+A Deployment is created to manage Traefik Ingress Controller pods.
+### Service: 
+A Service is created to access the Traefik Ingress Controller. This service is usually configured as LoadBalancer or NodePort.
+### Pod: 
+Deployment-related pods are created that contain Traefik Ingress Controller containers.
+### Custom Resource Definitions (CRDs): 
+A number of CRDs may be installed for more advanced features such as ### IngressRoute.
