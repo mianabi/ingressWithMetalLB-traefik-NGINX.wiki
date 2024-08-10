@@ -1,11 +1,11 @@
 # **Step 1 – Install Traefik Ingress Controller**
 
-## In this guide, we will install the Traefik Ingress Controller using Helm. Begin by installing Helm as below:
+### In this guide, we will install the Traefik Ingress Controller using Helm. Begin by installing Helm as below:
 $ curl -fsSL -o get_helm.sh https://raw.githubusercontent.com/helm/helm/master/scripts/get-helm-3
 $ chmod 700 get_helm.sh
 $ sudo ./get_helm.sh
 
-## Check your version of helm to confirm it was successfully installed:
+Check your version of helm to confirm it was successfully installed:
 $ helm version
 version.BuildInfo{Version:"v3.10.2", GitCommit:"50f003e5ee8704ec937a756c646870227d7c8b58", GitTreeState:"clean", GoVersion:"go1.18.8"}
 
