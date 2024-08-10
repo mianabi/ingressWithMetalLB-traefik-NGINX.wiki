@@ -1,23 +1,12 @@
 In MetalLB, creating a Load Balancer Services Pool of IP Addresses means defining a range of IP addresses that MetalLB can assign to LoadBalancer services. This feature allows you to implement LoadBalancer services in non-cloud environments (on-premises) using fixed IP addresses or specified IP pool.
-## Why do we need Pool of IP Addresses?
+### Why do we need Pool of IP Addresses?
 In cloud environments, LoadBalancer services automatically obtain external IP addresses from the cloud service provider. But in non-cloud environments, such as a local data center, these IP addresses must be managed manually. MetalLB simplifies this process and allows automatically assigning defined IPs to LoadBalancer services.
-## How to define Pool of IP Addresses in MetalLB
+### How to define Pool of IP Addresses in MetalLB
 To define an IP pool, you must create a ConfigMap for MetalLB that contains the settings for the IP pool. This ConfigMap usually contains information such as the range of IP addresses, the protocol used (such as Layer 2 or BGP), and other settings.
-## Sample ConfigMap file for MetalLB
+### Sample ConfigMap file for MetalLB
 Here is an example of a ConfigMap that defines an IP pool for MetalLB:
 
-apiVersion: v1
-kind: ConfigMap
-metadata:
-  namespace: metallb-system
-  name: config
-data:
-  config: |
-    address-pools:
-    - name: default
-      protocol: layer2
-      addresses:
-      - 192.168.1.240-192.168.1.250
+![Screenshot from 2024-08-10 19-32-13](https://github.com/user-attachments/assets/1881c1f7-1721-49d5-b32f-9c8d75c63fc7)
 
 In this example:
 
