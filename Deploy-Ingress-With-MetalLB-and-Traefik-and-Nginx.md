@@ -17,6 +17,8 @@ addresses: The range of IP addresses that will be used for LoadBalancer services
 
 By installing and configuring MetalLB and defining an IP pool, you can easily create LoadBalancer-type services in non-cloud environments and assign them static IP addresses. This allows you to manage your services more effectively with access to static IPs.
 
+### Therefore, in this project, we first install and configure MetaLB to give ip to the loadBalancer service related to Traefik and Nginx Ingress Controller.
+
 ## **Step 1 – Install Traefik Ingress Controller**
 
 ### In this guide, we will install the Traefik Ingress Controller using Helm. Begin by installing Helm as below:
