@@ -29,8 +29,7 @@ $ kubectl get all -n traefik
 ### Check Traefik service to check its Load balancer IP address:
 $ kubectl get svc -l app.kubernetes.io/name=traefik -n traefik
 
-NAME      TYPE           CLUSTER-IP      EXTERNAL-IP    PORT(S)                      AGE
-traefik   LoadBalancer   10.233.26.243   192.168.1.34   80:32715/TCP,443:30295/TCP   3h43m
+![Screenshot from 2024-08-10 19-22-35](https://github.com/user-attachments/assets/d1c17f4c-0bb8-45c5-a3c3-cfa7a5b30ce4)
 
 ### We can confirm our load balancer IP address is . You can map this in your /etc/hosts file:
 $ sudo vim /etc/hosts
