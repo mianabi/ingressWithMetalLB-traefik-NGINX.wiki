@@ -75,4 +75,4 @@ A Service is created to access the Traefik Ingress Controller. This service is u
 ### Pod: 
 Deployment-related pods are created that contain Traefik Ingress Controller containers.
 ### Custom Resource Definitions (CRDs): 
-A number of CRDs may be installed for more advanced features such as ### IngressRoute.
+A number of CRDs may be installed for more advanced features such as **IngressRoute**.
